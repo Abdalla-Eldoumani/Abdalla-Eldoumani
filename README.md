@@ -17,7 +17,7 @@ In April 2026, when I should've been studying for finals, I started writing an A
 
 **[AArch64 Playground](https://github.com/Abdalla-Eldoumani/aarch64-playground).** You write ARM assembly in a browser tab, step through it forwards and backwards, and see which line broke and why. It gets about 1,700 visitors a month, half of them from outside Canada. If it disagrees with the department's ARM server, the server is right, and 616 of the 621 programs I ran on both give the same result byte for byte. I lead it with Prof. Joyeeta Barai, Tan Michael Olsen and Ethan Brill. Rust, WebAssembly and Next.js.
 
-**[A patch in the Linux kernel](https://git.kernel.org/torvalds/c/e5c438c92dff).** One of the kernel's ARM tests had reported a pass since 2021 no matter what the checks inside it found. My fix is one line, and it's merged for Linux 7.5. C.
+**[A patch in the Linux kernel](https://git.kernel.org/torvalds/c/e5c438c92dff).** One of the kernel's ARM tests had reported a pass since 2021 no matter what the checks inside it found. My fix is one line, and it's merged for Linux 7.5. C. (My first open source contributions were two small pull requests to [Warp](https://github.com/warpdotdev/warp/pull/9471), the terminal, so it colours code in a few more languages now.)
 
 **[Peregrine](https://github.com/Abdalla-Eldoumani/peregrine).** A linear algebra library for Python that reads NumPy arrays in place. Version 3.1 is faster than NumPy in every benchmark that measured cleanly, with both on the same six threads (1.57x on float32 matrix multiply at 512, 1.13x on float64 at 2048). C++, AVX2 and CUDA.
 
