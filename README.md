@@ -8,8 +8,7 @@ In April 2026, when I should've been studying for finals, I started writing an A
 
 <a href="https://aarch64-playground.com">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/playground-phone-dark.png">
-    <source media="(max-width: 600px)" srcset="images/playground-phone-light.png">
+    <source media="(max-width: 600px)" srcset="images/playground-phone.png">
     <source media="(prefers-color-scheme: dark)" srcset="images/playground-dark.png">
     <img src="images/playground-light.png" alt="The AArch64 Playground stopped on line 17 of a program, with a message under the code saying the address is wrong, usually because an ldr lost its equals sign">
   </picture>
