@@ -16,7 +16,7 @@ In April 2026, when I should've been studying for finals, I started writing an A
 
 ## What I've built
 
-**[AArch64 Playground](https://github.com/Abdalla-Eldoumani/aarch64-playground)** (Rust, WebAssembly, Next.js). You write ARM assembly in a browser tab, step through it forwards and backwards, and see which line broke and why. I wrote the interpreter alone in three weeks, and I've led the project since, with Prof. Joyeeta Barai. It gets about 1,700 visitors a month, half of them from outside Canada. If it disagrees with the department's ARM server, the server is right. I ran 621 of the site's own programs on both, and 616 give the same output, exit code and files, byte for byte.
+**[AArch64 Playground](https://github.com/Abdalla-Eldoumani/aarch64-playground)** (Rust, WebAssembly, Next.js). You write ARM assembly in a browser tab, step through it forwards and backwards, and see which line broke and why. I wrote the interpreter alone in three weeks, and I've led the project since, with Prof. Joyeeta Barai. It gets about 1,700 visitors a month, half of them from outside Canada. If it disagrees with the department's ARM server, the server is right. I ran 714 of the site's own programs on both, and 710 give the same output, exit code and files, byte for byte.
 
 **[A patch in the Linux kernel](https://git.kernel.org/torvalds/c/e5c438c92dff)** (C). One of the kernel's ARM tests had reported a pass since 2021 no matter what the checks inside it found. My fix is one line, and it's merged for Linux 7.5. (My first open source contributions were two small pull requests to [Warp](https://github.com/warpdotdev/warp/pull/9471), the terminal, so it colours code in a few more languages now.)
 
