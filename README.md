@@ -47,11 +47,11 @@ In April 2026, when I should've been studying for finals, I started writing an A
 
 ## Teaching
 
-I was a TA for our assembly course (CPSC 355) for three terms, the last two as the Head TA, until December 2026. I've also built tools for two other courses: [Regex FSM](https://github.com/Abdalla-Eldoumani/regex-fsm) for theory of computation, with Ibrahim Ahmed, and the [Relational Algebra Playground](https://github.com/Abdalla-Eldoumani/relational-algebra-playground) for databases.
+I was a TA for our assembly course (CPSC 355) for three terms, the last two as the Head TA, until December 2026. I've also built tools for two other courses: [Regex FSM](https://github.com/Abdalla-Eldoumani/regex-fsm) for theory of computation, with Ibrahim Ahmed, and the [Relational Algebra Playground](https://github.com/Abdalla-Eldoumani/relational-algebra-playground) for databases. From April 2026 to January 2027 I was also the technical advisor for MIST (Muslim Innovators in Science and Technology), a new student club.
 
 ## Right now
 
-For my honours thesis I'm testing how well language models write ARM assembly, by running what they write. I'm also the technical advisor for MIST (Muslim Innovators in Science and Technology), a new student club.
+For my honours thesis I'm testing how well language models write ARM assembly, by running what they write.
 
 ## Off hours
 
